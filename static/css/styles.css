@@ -1,0 +1,457 @@
+/* BODY */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #E9F1FA;
+  font-family: sans-serif;
+}
+
+/* HEADINGS AND PARAGRAPHS */
+h2, p {
+  margin: 10px;
+}
+
+/* NAVIGATION BAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;  
+    padding: 0 20px;
+    height: 70px;
+    background-color: #004C8C;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+/* LOGO */
+.nav-left .logo {
+    height: 40px;
+    background-color: rgba(255, 255, 255, 0.945);
+    padding: 8px 16px;
+    border-radius: 6px;
+}
+
+/* CENTER MENU */
+.nav-center {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    font-weight: 600;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-center li a {
+    text-decoration: none;
+    color: white;
+    padding: 10px;    
+    font-size: 18px;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.nav-center li a:hover {
+    background-color: #D0E4F7;
+    color: #004C8C;
+}
+
+/* RIGHT NAV */
+.nav-right .login-btn {
+    background-color: #D0E4F7;
+    color: #004C8C;
+    font-weight: bold;
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background 0.2s ease, color 0.2s ease;
+    margin-right: 30px;
+}
+
+.nav-right .login-btn:hover {
+    background-color: #005FAF;
+    color: white;
+}
+
+/* HAMBURGER BUTTON (hidden by default) */
+.hamburger {
+    display: none;
+    font-size: 24px;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+/* INTRO DIV */
+.intro {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    text-align: left;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 20px;
+    margin: 0;
+    margin-top: 70px;
+    background-color: #D0E4F7;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding: 40px 20px;
+}
+
+.intro-text {
+    flex: 1;
+    flex-direction: column; 
+    align-items: center;
+    justify-content: justify;
+    text-align: center;
+    text-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.intro-text h1 {
+    font-size: 45px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.intro-text p {
+    font-size: 18px;
+    font-weight: 300;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+.intro-image {
+    flex: 1;
+    text-align: left;
+}
+
+.intro-image img {
+    width: 100%;
+    height: 300px;
+    border-radius: 12px;
+}
+
+.intro-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 24px;
+    background-color: #004C8C;
+    color: white;
+    font-weight: bold;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background 0.2s ease;
+    align-items: center;
+}
+
+.intro-button:hover {
+    background-color: #005FAF;
+    color: white;
+    text-decoration: underline;
+}
+
+/* Intro Get Started */
+
+.started-text {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 35px; /* default size */
+    margin-top: 15px;
+    text-align: center;
+}
+
+.started-container {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.started-box {
+    width: 480px;
+    max-width: 90%;
+    height: auto;
+    background-color: #E9F1FA;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    text-align: center;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding: 20px;
+    box-sizing: border-box;
+    overflow: hidden; /* prevent overflow */
+}
+
+.started-box img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    object-fit: contain;
+}
+
+.started-box h1 {
+    font-size: 40px; /* default size */
+    font-weight: 700;
+    line-height: 1.4;
+    text-align: justify;
+    margin-bottom: 15px;
+    overflow-wrap: break-word;
+}
+
+.started-box p {
+    font-size: 30px; /* default size */
+    font-weight: 300;
+    line-height: 1.6;
+    text-align: justify;
+    margin-bottom: 10px;
+    overflow-wrap: break-word;
+}
+
+.started-section {
+    padding: 50px 20px;   /* space around the section */
+}
+
+.started-button {
+    display: inline-block;       /* ensures it appears */
+    margin-top: 20px;
+    padding: 12px 24px;
+    background-color: #004C8C;
+    color: white;
+    font-weight: bold;
+    border-radius: 6px;
+    border: none;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.started-button:hover {
+    background-color: #005FAF;
+    color: white;
+    text-decoration: underline;
+}
+
+/* Quiz */
+
+.quiz-section {
+    padding: 50px 20px;   /* space around the section */
+    text-align: center;
+}
+
+.quiz-button {
+    display: inline-block;       /* ensures it appears */
+    margin-top: 20px;
+    padding: 12px 24px;
+    background-color: #004C8C;
+    color: white;
+    font-weight: bold;
+    border-radius: 6px;
+    border: none;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background 0.2s ease;
+    font-size: 25px;
+}
+
+.quiz-button:hover {
+    background-color: #005FAF;
+    color: white;
+    text-decoration: underline;
+}
+
+.quiz-button:active {
+    background-color: #005FAF;
+    color: white;
+}
+
+.quiz-intro {
+    font-family: 'Montserrat', sans-serif;
+    margin-top: 55px;
+    text-align: center;
+    background-color: #D0E4F7;
+    margin-left: 80px;
+    margin-right: 80px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.quiz-intro h1 {
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.quiz-intro p {
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 300;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+.quiz-intro p strong {
+    font-weight: 600;
+}
+
+.quiz-button-div {
+    justify-content: center;
+    font-size: 25px;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+/* Footer */
+
+.site-footer {
+    background-color: #004C8C;
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+    font-size: 14px;
+}
+
+.site-footer a {
+    color: white;
+    text-decoration: underline;
+}
+
+.site-footer a:hover {
+    color: #D0E4F7; /* optional hover effect */
+}
+
+/* ===== RESPONSIVE ===== */
+
+/* Desktop smaller */
+@media (max-width: 1024px) {
+    .started-box {
+        width: 45%;
+        height: auto;
+    }
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    .started-container {
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+    }
+
+    .started-box {
+        width: 80%;
+        height: auto;
+    }
+
+    .intro {
+        flex-direction: column;
+        padding: 30px 20px;
+    }
+
+    .intro-text, .intro-image {
+        flex: 1 1 100%;
+        text-align: center;
+    }
+
+    .intro-image img {
+        max-width: 100%;
+        height: 300px;
+    }
+    
+}
+
+/* Small screens */
+@media (max-width: 480px) {
+    .started-text {
+        font-size: 28px;
+    }
+
+    .started-box {
+        width: 95%;
+        padding: 15px;
+    }
+
+    .started-box h1 {
+        font-size: 24px;
+        text-align: center;
+    }
+
+    .started-box p {
+        font-size: 18px;
+    }
+
+    .nav-center {
+        display: none;
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+        text-align: center;
+        background-color: #004C8C;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        z-index: 999;
+        padding: 10px 0;
+    }
+
+    /* Show menu when active */
+    .nav-center.active {
+        display: flex;
+    }
+
+    /* Hamburger button visible */
+    .hamburger {
+        display: block;
+        cursor: pointer;
+    }
+
+    /* Right nav alignment */
+    .nav-right {
+        margin-left: auto;
+    }
+
+    .intro-text h1 {
+        font-size: 32px;
+    }
+
+    .intro-text p {
+        font-size: 16px;
+    }
+
+    .intro-button {
+        width: 100%;
+        text-align: center;
+    }
+
+    .intro-image img {
+        height: 250px;
+    }
+}
+
+/* Very small phones */
+@media (max-width: 375px) {
+    .navbar {
+        padding: 0 10px;
+        gap: 10px;
+    }
+
+    .nav-center li a,
+    .nav-right .login-btn {
+        font-size: 16px;
+        padding: 6px 12px;
+    }
+
+    .started-box h1 {
+        font-size: 20px;
+    }
+
+    .started-box p {
+        font-size: 14px;
+    }
+}
